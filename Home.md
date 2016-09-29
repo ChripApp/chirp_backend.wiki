@@ -1,7 +1,8 @@
 Welcome to the chirp_backend wiki!
 
 
-# In chirp_backend
+# Run
 
-## npm install
-## node server
+Go chirp_backend folder
+1. npm install
+1. node server
